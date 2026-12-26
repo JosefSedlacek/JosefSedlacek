@@ -1,60 +1,65 @@
 # Josef Sedláček
-**`Data Engineer & BI Developer`** · Hradec Králové · [sedlacekdata.cz](https://sedlacekdata.cz)
  
-Jsem datový inženýr a BI developer. Původním vzděláním chemický inženýr, ale nejvíc mě baví stavět věci, které z dat dělají něco užitečného: především reporting a různé automatizace a nástroje, které lidem šetří čas.
+**Data Engineer & BI Developer** | Hradec Králové, Czech Republic
  
-### 💼 Aktuální zaměstnání
-Pracuju jako **Cloud Data Engineer / BI Developer** v týmu CZ BI v **Albertu (Ahold Delhaize ČR)**. Starám se o datové pipeliny a reporting pro logistiku a supply chain: produktivita distribučních center, náklady na dopravu, personální HR reporting nebo napojení provozních dat ze strojů do datalaku. Úzce spolupracuju s logistikou a financemi.
+[sedlacekdata.cz](https://sedlacekdata.cz) | [josef@sedlacekdata.cz](mailto:josef@sedlacekdata.cz)
  
-Typicky to vypadá takto: **zdrojová data → Azure Data Factory → Databricks (PySpark, bronze - silver - gold) → Power BI**, s verzováním v Gitu a nasazováním přes dev/test/prod.
+I build data pipelines, Power BI reporting, and automation tools that replace manual work. My background is in chemical engineering and manufacturing, followed by retail logistics, so I understand the operations behind the data as well as the data itself.
  
-### 💼 Na volné noze (OSVČ)
-Pod značkou **[sedlacekdata.cz](https://sedlacekdata.cz)** pomáhám firmám s daty:
+## Current Role
  
-- **Datové analýzy** – od nepořádku v Excelu k číslům, kterým se dá věřit
-- **Automatizace** – spolehlivé skripty a toky (Python, Power Automate) které šetří lidem spoustu času
-- **Aplikace** – interní nástroje na míru, např. v oblasti plánování výroby
-- **Datové pipeliny** – pravidelné načítání, čištění a ukládání dat z ERP, databází i API
-- **Reporting v Power BI** – datové modely, DAX a reporty, které se aktualizují samy
+**Cloud Data Engineer / BI Developer, Albert (Ahold Delhaize Czech Republic)**
  
-Mám za sebou výrobu (gumárenství a plasty, SAP, plánování výroby) i retail a logistiku, takže rozumím i tomu, co data znamenají v provozu.
+I develop data pipelines and reporting for logistics and supply chain, working closely with the logistics and finance teams. My work covers:
  
-📫 **Kontakt:** [josef@sedlacekdata.cz](mailto:josef@sedlacekdata.cz)
+- Distribution center productivity
+- Transport costs
+- HR and workforce reporting
+- Integration of operational machine data into the data lake
  
----
+**Typical architecture:** source systems → Azure Data Factory → Databricks (PySpark, bronze / silver / gold) → Power BI, with Git version control and deployment across dev, test, and prod.
  
-### 🧰 Technologie
+## Freelance Services
  
-| Oblast | Nástroje |
+I also work with companies independently through [sedlacekdata.cz](https://sedlacekdata.cz):
+ 
+- **Data analysis:** turning messy spreadsheets into numbers you can trust
+- **Automation:** reliable Python and Power Automate workflows that eliminate repetitive work
+- **Custom applications:** internal tools built around your process, such as production planning
+- **Data pipelines:** scheduled ingestion, cleaning, and storage of data from ERP systems, databases, and APIs
+- **Power BI reporting:** data models, DAX, and reports that refresh automatically
+ 
+## Tech Stack
+ 
+| Area | Tools |
 |---|---|
 | **Data engineering** | Databricks, PySpark, Azure Data Factory, Delta Lake, SQL |
-| **BI & reporting** | Power BI, DAX, Power Query, datové modelování |
+| **BI & reporting** | Power BI, DAX, Power Query, data modeling, SSRS |
 | **Python** | pandas, Streamlit, Plotly, Matplotlib, Requests, Selenium, BeautifulSoup |
-| **Databáze** | MS SQL Server, Oracle |
-| **Automatizace** | Azure Data Factory, Python skripty, Excel VBA, Power Automate |
-| **Vývoj & DevOps** | Git, GitHub, VS Code, Agentic coding |
-| **Podnikové systémy** | SAP ERP, IFS, WMS Aristotelos, GoldStock, Gold, Dott, SSRS a další |
+| **Databases** | Microsoft SQL Server, Oracle |
+| **Automation** | Python, Power Automate, Excel VBA |
+| **Development** | Git, GitHub, VS Code, agentic coding |
+| **Enterprise systems** | SAP ERP, IFS, WMS Aristotelos, GoldStock, Gold, Dott |
  
 <p align="left">
-  <img alt="Python" width="36px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-  <img alt="Apache Spark" width="36px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachespark/apachespark-original.svg" />
-  <img alt="pandas" width="36px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" />
-  <img alt="Azure" width="36px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" />
-  <img alt="SQL Server" width="36px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" />
-  <img alt="Streamlit" width="36px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" />
-  <img alt="Jupyter" width="36px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" />
-  <img alt="Git" width="36px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
-  <img alt="GitHub" width="36px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
-  <img alt="VS Code" width="36px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" />
+  <img alt="Databricks" title="Databricks" height="36" src="https://api.iconify.design/devicon/databricks.svg?height=36" />&nbsp;&nbsp;
+  <img alt="Apache Spark (PySpark)" title="Apache Spark (PySpark)" height="36" src="https://api.iconify.design/devicon/apachespark.svg?height=36" />&nbsp;&nbsp;
+  <img alt="Azure Data Factory" title="Azure Data Factory" height="36" src="https://api.iconify.design/devicon/azuredatafactory.svg?height=36" />&nbsp;&nbsp;
+  <img alt="Power BI" title="Power BI" height="36" src="https://api.iconify.design/devicon/powerbi.svg?height=36" />&nbsp;&nbsp;
+  <img alt="Python" title="Python" height="36" src="https://api.iconify.design/devicon/python.svg?height=36" />&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/simple-icons/pandas.svg?color=%23ffffff&amp;height=36" />
+    <img alt="pandas" title="pandas" height="36" src="https://api.iconify.design/devicon/pandas.svg?height=36" />
+  </picture>&nbsp;&nbsp;
+  <img alt="Streamlit" title="Streamlit" height="36" src="https://api.iconify.design/devicon/streamlit.svg?height=36" />&nbsp;&nbsp;
+  <img alt="Selenium" title="Selenium" height="36" src="https://api.iconify.design/devicon/selenium.svg?height=36" />&nbsp;&nbsp;
+  <img alt="Microsoft SQL Server" title="Microsoft SQL Server" height="36" src="https://api.iconify.design/devicon/microsoftsqlserver.svg?height=36" />&nbsp;&nbsp;
+  <img alt="Oracle" title="Oracle" height="36" src="https://api.iconify.design/devicon/oracle.svg?height=36" />&nbsp;&nbsp;
+  <img alt="Git" title="Git" height="36" src="https://api.iconify.design/devicon/git.svg?height=36" />&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/simple-icons/github.svg?color=%23ffffff&amp;height=36" />
+    <img alt="GitHub" title="GitHub" height="36" src="https://api.iconify.design/devicon/github.svg?height=36" />
+  </picture>&nbsp;&nbsp;
+  <img alt="VS Code" title="VS Code" height="36" src="https://api.iconify.design/devicon/vscode.svg?height=36" />&nbsp;&nbsp;
+  <img alt="SAP" title="SAP" height="36" src="https://api.iconify.design/logos/sap.svg?height=36" />&nbsp;&nbsp;
 </p>
- 
----
- 
-### 📈 Kudy jsem šel
-- **Data Engineering, Albert** – cloudové pipeliny a BI pro logistiku a supply chain
-- **Supply Chain Specialist, Albert** – ETL v Pythonu/pandas a reporting v Power BI
-- **Procesní inženýr, výroba (gumárenství/plasty)** – výrobní reporting, data ze SAP, aplikace pro plánování výroby
-- **Vzdělání** – chemické inženýrství
- 
-### 🎯 Na čem teď pracuju
-Zdokonaluju se v pokročilém SQL, PySparku a Azure. Bokem stavím malé nástroje v Pythonu, které nahrazují ruční práci v Excelu.
